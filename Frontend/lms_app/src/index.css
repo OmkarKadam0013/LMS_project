@@ -1,0 +1,160 @@
+@import "tailwindcss";
+
+/* Sophisticated Inputs */
+.input {
+  @apply w-full rounded-xl border border-gray-300 bg-white px-4 py-3
+         text-gray-900 placeholder-gray-400
+         shadow-sm
+         transition-all duration-200
+         focus:outline-none focus:border-blue-500
+         focus:ring-4 focus:ring-blue-100;
+}
+
+.input-error {
+  @apply border-red-500 focus:border-red-500 focus:ring-red-100;
+}
+
+/* Card upgrade */
+.card {
+  @apply bg-white rounded-2xl shadow-lg border border-gray-100;
+}
+
+/* PRIMARY BUTTON */
+.btn-primary {
+  @apply w-full inline-flex items-center justify-center
+         rounded-xl px-6 py-3
+         bg-gradient-to-r from-blue-600 to-blue-700
+         text-white font-semibold tracking-wide
+         shadow-md
+         transition-all duration-200 ease-out;
+
+  @apply hover:from-blue-700 hover:to-blue-800
+         hover:shadow-lg hover:-translate-y-[1px];
+
+  @apply active:translate-y-0 active:shadow-sm;
+
+  @apply focus:outline-none focus:ring-4 focus:ring-blue-300;
+}
+
+/* PRIMARY BUTTON */
+.btn-primary {
+  @apply inline-flex items-center justify-center
+         cursor-pointer
+         rounded-xl px-6 py-3
+         bg-gradient-to-r from-blue-600 to-blue-700
+         text-white font-semibold tracking-wide
+         shadow-md
+         transition-all duration-200 ease-out;
+
+  @apply hover:from-blue-700 hover:to-blue-800
+         hover:shadow-lg hover:-translate-y-[1px];
+
+  @apply active:translate-y-0 active:shadow-sm;
+
+  @apply focus:outline-none focus:ring-4 focus:ring-blue-300;
+}
+
+/* SECONDARY BUTTON */
+.btn-secondary {
+  @apply inline-flex items-center justify-center
+         cursor-pointer
+         rounded-xl px-6 py-3
+         border border-gray-300
+         bg-white text-gray-700 font-semibold
+         shadow-sm
+         transition-all duration-200;
+
+  @apply hover:bg-gray-50 hover:shadow-md hover:-translate-y-[1px];
+
+  @apply active:translate-y-0 active:shadow-sm;
+
+  @apply focus:outline-none focus:ring-4 focus:ring-gray-200;
+}
+
+/* DANGER BUTTON */
+.btn-danger {
+  @apply inline-flex items-center justify-center
+         cursor-pointer
+         rounded-xl px-5 py-2.5
+         bg-red-600 text-white font-semibold
+         shadow-md
+         transition-all duration-200;
+
+  @apply hover:bg-red-700 hover:shadow-lg;
+
+  @apply focus:outline-none focus:ring-4 focus:ring-red-300;
+}
+
+
+/* Card – used everywhere */
+.card {
+  @apply bg-white rounded-2xl border border-gray-100
+         shadow-sm p-6
+         transition-all duration-200;
+}
+
+.card:hover {
+  @apply shadow-md;
+}
+
+/* Section title */
+.section-title {
+  @apply text-3xl font-bold text-gray-900;
+}
+
+/* Muted text */
+.text-muted {
+  @apply text-gray-500;
+}
+
+/* =========================
+   PRIMARY – BIG CTA
+   ========================= */
+.btn-primary {
+  @apply inline-flex items-center justify-center
+         cursor-pointer
+         rounded-xl
+         px-6 py-3
+         bg-gradient-to-r from-blue-600 to-blue-700
+         text-white text-base font-semibold
+         shadow-md
+         transition-all duration-200;
+
+  @apply hover:from-blue-700 hover:to-blue-800
+         hover:shadow-lg;
+
+  @apply focus:outline-none focus:ring-4 focus:ring-blue-300;
+}
+
+/* =========================
+   MEDIUM – CARD ACTION
+   ========================= */
+.btn-medium {
+  @apply inline-flex items-center justify-center
+         cursor-pointer
+         rounded-lg
+         px-5 py-2.5
+         bg-blue-600
+         text-white text-sm font-semibold
+         shadow-sm
+         transition-all duration-200;
+
+  @apply hover:bg-blue-700 hover:shadow-md;
+
+  @apply focus:outline-none focus:ring-2 focus:ring-blue-300;
+}
+
+/* =========================
+   SMALL – TOOLBAR / INLINE
+   ========================= */
+.btn-small {
+  @apply inline-flex items-center justify-center
+         cursor-pointer
+         rounded-md
+         px-4 py-2
+         bg-blue-600
+         text-white text-sm font-medium
+         transition;
+
+  @apply hover:bg-blue-700;
+}
